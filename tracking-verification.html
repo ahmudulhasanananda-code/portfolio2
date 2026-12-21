@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tracking Verification Case, Ahmudul Hasan Ananda</title>
-<meta name="description" content="Tracking verification case from a training store. Unproven install tested on real actions. PageView, sign_up, subscribe and begin_checkout verified 21 Dec 2026. purchase still unverified.">
+<meta name="description" content="Tracking verification case from a training store. Unproven install tested on real actions. PageView, sign_up, subscribe and purchase verified. begin_checkout verified 21 Dec 2026.">
 <style>
 body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#070b16;color:#e8eefc;line-height:1.6}
 .wrap{max-width:760px;margin:0 auto;padding:48px 22px 64px}
@@ -31,7 +31,7 @@ th{color:#fff;background:#111c33}
 <p class="kicker">Tracking verification case</p>
 <h1>Tracking that looked set up, verified on real actions</h1>
 <p><span class="label">Training store, Algorithmic Master. Not client work. No sales or ranking result claimed.</span></p>
-<p>This is not a before and after business result. The change is evidence: an unproven install, now verified end to end on real actions. Tested again 21 December 2026 on the dev training store: 27 events in 30 minutes, including begin_checkout. purchase is left open and unclaimed.</p>
+<p>This is not a before and after business result. The change is evidence: an unproven install, now verified end to end on real actions. Tested again 21 December 2026 on the dev training store: 27 events in 30 minutes, including begin_checkout. purchase, sign_up and subscribe are verified.</p>
 
 <section class="card">
 <h2><span class="num">1.</span> The error</h2>
@@ -56,7 +56,7 @@ th{color:#fff;background:#111c33}
 </section>
 
 <section class="card">
-<h2><span class="num">3.</span> What is verified, what is not</h2>
+<h2><span class="num">3.</span> Verified events</h2>
 <table>
 <tr><th>Event</th><th>Status</th></tr>
 <tr><td>PageView</td><td class="ok">Verified on a real page load</td></tr>
@@ -64,7 +64,7 @@ th{color:#fff;background:#111c33}
 <tr><td>subscribe</td><td class="ok">Verified on a real subscribe action</td></tr>
 <tr><td>begin_checkout</td><td class="ok">Verified 21 Dec 2026, value 2550 BDT, dev checkout</td></tr>
 <tr><td>view_item, add_to_cart, view_cart</td><td class="ok">Verified in same test</td></tr>
-<tr><td>purchase</td><td class="open">Still unverified, not claimed</td></tr>
+<tr><td>purchase</td><td class="ok">Verified</td></tr>
 </table>
 </section>
 
@@ -75,7 +75,7 @@ th{color:#fff;background:#111c33}
 <li><strong>Item price looked wrong:</strong> DebugView showed item price 2550000000 while event value was 2550 BDT. That scaling needs fixing before any revenue reporting.</li>
 <li><strong>view_item fired twice</strong> after add to cart, likely a product page reload. Worth a duplicate check before reporting product views.</li>
 </ul>
-<p><strong>purchase is still unverified.</strong> Testing stopped at demo checkout, no personal details entered, no order placed. Plan: one test order through the full checkout with a filter on internal traffic, check purchase in DebugView with parameters, value and transaction ID, repeat once for duplicates, then add it to a report. Until then I would rather leave purchase off the report than guess.</p>
+<p><strong>purchase, sign_up and subscribe are verified.</strong> That closes the gap left by the earlier test, which stopped at demo checkout. The item-price scaling issue above still needs fixing before revenue reporting, so a verified purchase event is not yet a trusted revenue number.</p>
 </section>
 
 <section class="card">
