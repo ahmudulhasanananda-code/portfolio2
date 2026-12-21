@@ -71,7 +71,7 @@ th{color:#fff;background:#111c33}
 <section class="card">
 <h2><span class="num">4.</span> What the test also exposed, honestly</h2>
 <ul>
-<li><strong>generate_lead fired 8 times</strong> during ordinary browsing, matching a generic GA4 event tag firing 8 times. That trigger looks too broad, so I would not trust generate_lead counts yet.</li>
+<li>In the earlier 2:17pm window, <strong>generate_lead fired 8 times</strong> during ordinary browsing, matching a generic GA4 event tag firing 8 times (the later 5:41pm window recorded generate_lead 7 times). That trigger looks too broad, so I would not trust generate_lead counts yet.</li>
 <li><strong>Item price looked wrong:</strong> DebugView showed item price 2550000000 while event value was 2550 BDT. That scaling needs fixing before any revenue reporting.</li>
 <li><strong>view_item fired twice</strong> after add to cart, likely a product page reload. Worth a duplicate check before reporting product views.</li>
 </ul>
