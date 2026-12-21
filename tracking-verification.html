@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tracking Verification Case, Ahmudul Hasan Ananda</title>
-<meta name="description" content="Tracking verification case from a training store. Unproven install tested on real actions. PageView, sign_up and subscribe verified. begin_checkout and purchase still unverified.">
+<meta name="description" content="Tracking verification case from a training store. Unproven install tested on real actions. PageView, sign_up, subscribe and begin_checkout verified 21 Dec 2026. purchase still unverified.">
 <style>
 body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#070b16;color:#e8eefc;line-height:1.6}
 .wrap{max-width:760px;margin:0 auto;padding:48px 22px 64px}
@@ -17,8 +17,7 @@ h1{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:10px 0 14px}
 p,li{color:#c3cee6}
 strong{color:#fff}
 a{color:#22d3ee}
-.placeholder{border:2px dashed #334155;border-radius:12px;padding:28px 18px;text-align:center;color:#94a3b8;background:#0a1120;margin:14px 0}
-.placeholder strong{color:#e2e8f0;display:block;margin-bottom:6px}
+figure{margin:16px 0}figure img{width:100%;height:auto;border:1px solid #1e2b47;border-radius:12px;display:block}figcaption{color:#94a3b8;font-size:14px;margin-top:8px}
 table{width:100%;border-collapse:collapse;margin:12px 0}
 th,td{border:1px solid #1e2b47;padding:10px;text-align:left;color:#c3cee6}
 th{color:#fff;background:#111c33}
@@ -32,15 +31,13 @@ th{color:#fff;background:#111c33}
 <p class="kicker">Tracking verification case</p>
 <h1>Tracking that looked set up, verified on real actions</h1>
 <p><span class="label">Training store, Algorithmic Master. Not client work. No sales or ranking result claimed.</span></p>
-<p>This is not a before and after business result. The change is evidence: an unproven install, now verified end to end on real actions for three events, with two events left open and unclaimed.</p>
+<p>This is not a before and after business result. The change is evidence: an unproven install, now verified end to end on real actions. Tested again 21 December 2026 on the dev training store: 27 events in 30 minutes, including begin_checkout. purchase is left open and unclaimed.</p>
 
 <section class="card">
 <h2><span class="num">1.</span> The error</h2>
 <p>Tags were saved, but real events were not proven. A tag firing on a test page is not tracking. If tracking is wrong, ad money goes to the wrong pages and you cannot tell which clicks became leads.</p>
-<div class="placeholder">
-<strong>Screenshot to add: the gap before the fix</strong>
-Tag Assistant or GTM preview showing an event that existed but never fired on a real action. Red box on the missing or unproven event. Real screen only, no mockup.
-</div>
+<figure><img src="tracking-baseline.jpg" alt="GA4 DebugView for Algorithmic Master showing zero events, waiting for debug events, before the test on 21 December 2026" loading="lazy">
+<figcaption>Real screen, 21 December 2026: GA4 DebugView baseline for Algorithmic Master, zero events before I triggered real actions on the dev store. Installed is not the same as proven.</figcaption></figure>
 </section>
 
 <section class="card">
@@ -51,10 +48,11 @@ Tag Assistant or GTM preview showing an event that existed but never fired on a 
 <li>Repeat the same signup and check the count stays at one, so duplicates do not inflate the numbers.</li>
 <li>Recheck the event count in GA4 next to the date tested.</li>
 </ul>
-<div class="placeholder">
-<strong>Screenshot to add: the verified events after</strong>
-DebugView or GA4 showing PageView, sign_up and subscribe firing with parameters, next to the test date. Red box on those three events. Real screen only, no mockup.
-</div>
+<figure><img src="tracking-begin-checkout.jpg" alt="GA4 DebugView showing begin_checkout event with parameters including value 2550" loading="lazy">
+<figcaption>Real screen, 21 December 2026 at 2:17pm Dhaka: begin_checkout in DebugView with its parameters, value 2550 BDT, on the dev checkout page for Pro Grip Goalkeeper Gloves. No order was placed.</figcaption></figure>
+<figure><img src="tracking-tag-assistant.jpg" alt="Tag Assistant connected to the Algorithmic Master dev store showing GA4 tags fired including view_item and add_to_cart" loading="lazy">
+<figcaption>Tag Assistant on the dev store, same test: GA4 view_item fired 2 times, add_to_cart 1 time, view_cart and begin_checkout in the event list. Home to Shop to product to cart to checkout, real clicks only.</figcaption></figure>
+<p>Top Events in that 30 minute window: generate_lead 8, page_view 6, user_engagement 5, view_item 2, session_start 1, add_to_cart 1, form_start 1, form_submit 1, view_cart 1, begin_checkout 1. Total 27.</p>
 </section>
 
 <section class="card">
@@ -64,14 +62,20 @@ DebugView or GA4 showing PageView, sign_up and subscribe firing with parameters,
 <tr><td>PageView</td><td class="ok">Verified on a real page load</td></tr>
 <tr><td>sign_up</td><td class="ok">Verified on a real registration</td></tr>
 <tr><td>subscribe</td><td class="ok">Verified on a real subscribe action</td></tr>
-<tr><td>begin_checkout</td><td class="open">Still unverified, not claimed</td></tr>
+<tr><td>begin_checkout</td><td class="ok">Verified 21 Dec 2026, value 2550 BDT, dev checkout</td></tr>
+<tr><td>view_item, add_to_cart, view_cart</td><td class="ok">Verified in same test</td></tr>
 <tr><td>purchase</td><td class="open">Still unverified, not claimed</td></tr>
 </table>
 </section>
 
 <section class="card">
-<h2><span class="num">4.</span> Plan for the two unverified events</h2>
-<p>I would run a test order through the full checkout with a filter on internal traffic, then check begin_checkout and purchase in DebugView with their parameters and value, repeat once to check for duplicates, and only then add them to any report. Until that test is done, I would rather leave them off the report than guess.</p>
+<h2><span class="num">4.</span> What the test also exposed, honestly</h2>
+<ul>
+<li><strong>generate_lead fired 8 times</strong> during ordinary browsing, matching a generic GA4 event tag firing 8 times. That trigger looks too broad, so I would not trust generate_lead counts yet.</li>
+<li><strong>Item price looked wrong:</strong> DebugView showed item price 2550000000 while event value was 2550 BDT. That scaling needs fixing before any revenue reporting.</li>
+<li><strong>view_item fired twice</strong> after add to cart, likely a product page reload. Worth a duplicate check before reporting product views.</li>
+</ul>
+<p><strong>purchase is still unverified.</strong> Testing stopped at demo checkout, no personal details entered, no order placed. Plan: one test order through the full checkout with a filter on internal traffic, check purchase in DebugView with parameters, value and transaction ID, repeat once for duplicates, then add it to a report. Until then I would rather leave purchase off the report than guess.</p>
 </section>
 
 <section class="card">
