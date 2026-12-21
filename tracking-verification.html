@@ -31,13 +31,13 @@ th{color:#fff;background:#111c33}
 <p class="kicker">Tracking verification case</p>
 <h1>Tracking that looked set up, verified on real actions</h1>
 <p><span class="label">Training store, Algorithmic Master. Not client work. No sales or ranking result claimed.</span></p>
-<section class="card"><h2>Featured result: purchase retested (round 3)</h2><p><strong>Micro-diagnosis:</strong> the install was present but the events were unproven. Testing on real actions verified the core funnel, and exposed a too-broad generate_lead trigger and wrong item-price scaling.</p><p><strong>Purchase test order:</strong> retested 21 Dec 2026 on the training store. Demo order 183, Hat x1, 92.00 BDT total including 80 BDT Inside Dhaka shipping, Cash on delivery, order confirmation received. Training store only: no real order was fulfilled and no payment was taken online.</p></section><p>This is not a before and after business result. The change is evidence: an unproven install, now verified end to end on real actions. Tested again 21 December 2026 on the dev training store: 27 events in 30 minutes, including begin_checkout. purchase, sign_up and subscribe are verified.</p>
+<section class="card"><h2>Featured result: purchase retested (round 3)</h2><p><strong>Micro-diagnosis:</strong> the install was present but the events were unproven. Testing on real actions verified the core funnel, and exposed a too-broad generate_lead trigger and wrong item-price scaling.</p><p><strong>Purchase test order:</strong> retested 21 Dec 2026 on the training store. Demo order 183, Hat x1, 92.00 BDT total including 80 BDT Inside Dhaka shipping, Cash on delivery, order confirmation received. GA4 DebugView purchase: transaction_id 183, value 92, shipping 80, currency BDT; item price 12,000,000 (micros, 12 × 1,000,000). Training store only: no real order was fulfilled and no payment was taken online.</p></section><p>This is not a before and after business result. The change is evidence: an unproven install, now verified end to end on real actions. Tested again 21 December 2026 on the dev training store: 27 events in 30 minutes, including begin_checkout. purchase, sign_up and subscribe are verified.</p>
 
 <section class="card">
 <h2><span class="num">1.</span> The error</h2>
 <p>Tags were saved, but real events were not proven. A tag firing on a test page is not tracking. If tracking is wrong, ad money goes to the wrong pages and you cannot tell which clicks became leads.</p>
 <figure><img src="tracking-baseline.jpg" alt="GA4 DebugView for Algorithmic Master showing zero events, waiting for debug events, before the test on 21 December 2026" loading="lazy">
-<figcaption><strong>Baseline (before test actions):</strong> Real screen, 21 December 2026: GA4 DebugView baseline for Algorithmic Master, zero events before I triggered real actions on the dev store. Installed is not the same as proven.</figcaption></figure>
+<figcaption><strong>Baseline (before test actions):</strong> 21 December 2026: GA4 DebugView, zero events before test actions. Installed is not proven.</figcaption></figure>
 </section>
 
 <section class="card">
