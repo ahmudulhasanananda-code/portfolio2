@@ -537,8 +537,8 @@ footer a:hover{color:var(--cyan)}
 /* film grain + cursor spotlight over everything, under nothing interactive */
 body::after{content:"";position:fixed;inset:-50%;z-index:90;pointer-events:none;opacity:.05;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.9'/%3E%3C/svg%3E")}
-body::before{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;
-  background:radial-gradient(560px circle at var(--mx) var(--my),rgba(34,211,238,.075),rgba(139,92,246,.04) 42%,transparent 68%)}
+body::before{content:"";position:fixed;left:var(--mx);top:var(--my);width:560px;height:560px;transform:translate(-50%,-50%);z-index:1;pointer-events:none;
+  background:radial-gradient(circle,rgba(34,211,238,.075),rgba(139,92,246,.04) 42%,transparent 68%)}
 main,section,header,footer,.marquee,.ribbon{position:relative;z-index:2}
 nav{z-index:50}
 
@@ -785,7 +785,8 @@ h2.title.in .hl,.climb h2.title .hl{background-size:100% 4px}
   body::after{display:none}
 }
 @media (max-width:760px){
-  .hero-grid,.orb.a,.orb.b,.portrait .frame,.portrait .frame::before,.shape-ring,.orbit-badge svg,.card-art::before,.code-card::before,.cf-seo,.cf-ads,.cf-links,.cf-ctg{animation:none!important}
+  .hero-grid,.orb.a,.orb.b,.portrait .frame,.portrait .frame::before,.shape-ring,.orbit-badge svg,.card-art::before,.code-card::before,.cf-seo,.cf-ads,.cf-links,.cf-ctg,.hero h1,.logo .name,.btn.primary,.badge::after{animation:none!important}
+  body::before{display:none!important}
   body::after{display:none!important}
   html{scroll-behavior:auto}
   .js .climb-track{height:180vh}
@@ -1357,12 +1358,12 @@ h2.title.in .hl,.climb h2.title .hl{background-size:100% 4px}
   var nodes = [], rafId = null, heroVisible = true;
   var COLORS = ["34,211,238","139,92,246","244,114,182","56,189,248"];
   function sizeCanvas(){
-    var dpr = Math.min(window.devicePixelRatio || 1, 1.25);
+    var dpr = 1;
     heroRect = hero.getBoundingClientRect();
     canvas.width = hero.offsetWidth * dpr;
     canvas.height = hero.offsetHeight * dpr;
     ctx.setTransform(dpr,0,0,dpr,0,0);
-    var count = Math.min(40, Math.max(34, Math.floor(hero.offsetWidth / 15)));
+    var count = Math.min(24, Math.max(14, Math.floor(hero.offsetWidth / 60)));
     nodes = [];
     for(var i=0;i<count;i++){
       nodes.push({
@@ -1372,9 +1373,12 @@ h2.title.in .hl,.climb h2.title .hl{background-size:100% 4px}
       });
     }
   }
-  function drawCanvas(){
+  var lastDraw = 0;
+  function drawCanvas(now){
     if(!heroVisible){ rafId = null; return; }
     rafId = requestAnimationFrame(drawCanvas);
+    if(now && now - lastDraw < 33) return;
+    lastDraw = now || 0;
     var W = hero.offsetWidth, H = hero.offsetHeight;
     ctx.clearRect(0,0,W,H);
     var mx = mouseX - (heroRect ? heroRect.left : 0);
@@ -1432,8 +1436,9 @@ h2.title.in .hl,.climb h2.title .hl{background-size:100% 4px}
   }
   var ghostWords = Array.prototype.slice.call(document.querySelectorAll(".bg-word,.hero-ghost"));
 
-  var ticking = false;
+  var ticking = false, cursorRaf = null;
   function frame(){
+    cursorRaf = null;
     /* cursor ring eases after the dot */
     ringX += (mouseX - ringX) * .16;
     ringY += (mouseY - ringY) * .16;
@@ -1442,15 +1447,19 @@ h2.title.in .hl,.climb h2.title .hl{background-size:100% 4px}
       var half = ring.classList.contains("hot") ? 31 : 19;
       ring.style.transform = "translate(" + (ringX-half) + "px," + (ringY-half) + "px)";
     }
-    requestAnimationFrame(frame);
+    if(Math.abs(mouseX-ringX) > .5 || Math.abs(mouseY-ringY) > .5) cursorRaf = requestAnimationFrame(frame);
   }
-  requestAnimationFrame(frame);
 
+  var spotTicking = false;
   document.addEventListener("pointermove", function(e){
     mouseX = e.clientX; mouseY = e.clientY;
-    root.style.setProperty("--mx", mouseX + "px");
-    root.style.setProperty("--my", mouseY + "px");
-    heroRect = hero.getBoundingClientRect();
+    if(fine && !cursorRaf) cursorRaf = requestAnimationFrame(frame);
+    if(!spotTicking){ spotTicking = true; requestAnimationFrame(function(){
+      spotTicking = false;
+      root.style.setProperty("--mx", mouseX + "px");
+      root.style.setProperty("--my", mouseY + "px");
+      heroRect = hero.getBoundingClientRect();
+    }); }
   }, {passive:true});
 
   function onScrollFx(){
