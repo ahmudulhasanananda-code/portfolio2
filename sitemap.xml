@@ -1,45 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://ahaportfolio.netlify.app/</loc>
-    <lastmod>2026-08-29</lastmod>
+    <loc>https://ahaportfolio.pages.dev/</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://ahaportfolio.netlify.app/seo-aeo-geo.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://ahaportfolio.pages.dev/seo-aeo-geo</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ahaportfolio.netlify.app/local-seo-gbp-check.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://ahaportfolio.pages.dev/local-seo-gbp-check</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://ahaportfolio.netlify.app/manual-check-sample.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <loc>https://ahaportfolio.pages.dev/manual-check-sample</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ahaportfolio.netlify.app/programmatic-seo-demo.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <loc>https://ahaportfolio.pages.dev/programmatic-seo-demo</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ahaportfolio.netlify.app/blog.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <loc>https://ahaportfolio.pages.dev/blog</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ahaportfolio.netlify.app/tracking-verification.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://ahaportfolio.pages.dev/tracking-verification</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url> <loc>https://ahaportfolio.netlify.app/parasite-seo-blog.html</loc> <lastmod>2027-01-01</lastmod> <changefreq>monthly</changefreq> <priority>0.8</priority> </url> </urlset>
+  <url> <loc>https://ahaportfolio.pages.dev/parasite-seo-blog</loc> <lastmod>2027-01-01</lastmod> <changefreq>monthly</changefreq> <priority>0.8</priority> </url> </urlset>

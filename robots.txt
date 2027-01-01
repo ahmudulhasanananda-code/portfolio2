@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ahaportfolio.netlify.app/sitemap.xml
+Sitemap: https://ahaportfolio.pages.dev/sitemap.xml
