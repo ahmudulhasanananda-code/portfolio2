@@ -15,7 +15,7 @@
 <style>
 :root{
   --bg:#05070f; --bg2:#090d1d; --panel:#0b1024; --panel2:#0e1430;
-  --ink:#eef2ff; --muted:#9aa7c7; --faint:#64719a;
+  --ink:#eef2ff; --muted:#9aa7c7; --faint:#8494bc;
   --cyan:#22d3ee; --blue:#38bdf8; --violet:#8b5cf6; --pink:#f472b6; --green:#34d399;
   --line:rgba(148,163,255,.16);
   --grad:linear-gradient(92deg,#a5f3fc 0%,#22d3ee 38%,#818cf8 72%,#a855f7 100%);
@@ -248,7 +248,8 @@ h2.title .hl{color:var(--cyan);text-shadow:0 0 22px rgba(34,211,238,.45)}
   </div>
 </nav>
 
-<!-- HERO -->
+<main id="main">
+  <!-- HERO -->
 <header class="hero" id="hero">
   <canvas id="signalCanvas" aria-hidden="true"></canvas>
   <div class="hero-grid" data-parallax="0.06" aria-hidden="true"></div>
@@ -645,7 +646,7 @@ nav.scrolled .nav-in{background:rgba(7,10,24,.78);border-color:var(--line);backd
   background:rgba(9,13,29,.92);box-shadow:0 22px 50px rgba(0,0,0,.4)}
 .marquee-track{animation-duration:24s}
 .marquee:hover .marquee-track{animation-play-state:paused}
-.marquee span:nth-child(even){color:transparent;-webkit-text-stroke:1px rgba(148,163,255,.55)}
+.marquee span:nth-child(even){color:rgba(148,163,255,.85);-webkit-text-stroke:1px rgba(148,163,255,.85)}
 .marquee span:nth-child(even) b{-webkit-text-stroke:0;color:var(--pink)}
 
 /* section titles: underline that draws itself, ghost words drift */
@@ -904,7 +905,8 @@ h2.title.in .hl,.climb h2.title .hl{background-size:100% 4px}
   </div>
 </section>
 
-<footer>
+</main>
+  <footer>
   <div class="wrap foot-in">
     <span>© <span id="year">2026</span> Ahmudul Hasan Ananda · Chattogram, BD</span>
     <span>Data drives growth.</span>
@@ -1044,7 +1046,7 @@ h2.title.in .hl,.climb h2.title .hl{background-size:100% 4px}
       + '<div class="tags">'+p.tags.map(function(t){return '<span class="tag">'+t+'</span>';}).join("")
       +   '<span class="tag honest">'+p.label+'</span></div>'
       + '<h3>'+p.t+'</h3><p>'+p.d+'</p>'
-      + '<a class="view" style="color:'+p.c+'" href="'+(p.link || DRIVE)+'" target="_blank" rel="noopener">VIEW PROJECT →</a>'
+      + '<a class="view" style="color:'+p.c+'" href="'+(p.link || DRIVE)+'" target="_blank" rel="noopener" aria-label="View project: '+p.t.replace(/&/g,"and")+' (opens in new tab)">VIEW PROJECT →</a>'
       + '</article>';
   }).join("");
   var countEl = document.getElementById("filterCount");
