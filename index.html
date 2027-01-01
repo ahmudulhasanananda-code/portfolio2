@@ -11,7 +11,8 @@
 <script>document.documentElement.className += ' js';</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"></noscript>
 <style>
 :root{
   --bg:#05070f; --bg2:#090d1d; --panel:#0b1024; --panel2:#0e1430;
@@ -281,7 +282,7 @@ h2.title .hl{color:var(--cyan);text-shadow:0 0 22px rgba(34,211,238,.45)}
       </div>
     </div>
     <div class="portrait" data-parallax="0.045">
-      <div class="frame"><img src="ananda-pfp.webp" alt="Portrait of Ahmudul Hasan Ananda" width="800" height="800" decoding="async" fetchpriority="high"></div>
+      <div class="frame"><img src="ananda-pfp.webp" alt="Portrait of Ahmudul Hasan Ananda" width="800" height="800" decoding="async"></div>
       <span class="chip-float cf-seo" data-parallax="-0.16"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>SEO</span>
       <span class="chip-float cf-ads" data-parallax="0.20"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>ADS</span>
       <span class="chip-float cf-links" data-parallax="-0.12"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>LINKS</span>
