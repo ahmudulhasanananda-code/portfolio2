@@ -1,0 +1,24 @@
+# Ahmudul Hasan Ananda
+
+> Digital marketing and technical SEO specialist based in Chattogram, Bangladesh. This portfolio shows hand-checked local SEO, Google Business Profile, technical SEO, Google Ads, and tracking work, with training and sample work labelled honestly.
+
+Important context for agents: Ahmudul has completed 15 manual unpaid checks. No paid client work or client result is claimed on this site. Training, course, sample, and demo work is labelled as such. No ranking, traffic, sales, or AI citation result is guaranteed.
+
+## Portfolio
+
+- [Home](https://ahaportfolio.pages.dev/): Services, featured work, toolkit, blog and demos, and contact details.
+- [Manual Local SEO Check Sample](https://ahaportfolio.pages.dev/manual-check-sample): Real manual check sample for local SEO and Google Business Profile work.
+- [Tracking Verification](https://ahaportfolio.pages.dev/tracking-verification): Training store evidence for analytics, Google Tag Manager, browser tracking, and server tracking checks.
+- [Blog and Demos](https://ahaportfolio.pages.dev/blog): Index of checks, demos, and explainers that can be opened directly.
+
+## Checks and explainers
+
+- [Local SEO and Google Business Profile Check](https://ahaportfolio.pages.dev/local-seo-gbp-check): What a local search and Google Business Profile check covers for home service businesses.
+- [Parasite SEO: why it works, why it is risky](https://ahaportfolio.pages.dev/parasite-seo-blog): Real examples, sources, benefits, and removal or penalty risks.
+- [Programmatic SEO Demo](https://ahaportfolio.pages.dev/programmatic-seo-demo): Honest sample-data demo showing one template plus data creating service and city pages.
+- [SEO vs AEO vs GEO](https://ahaportfolio.pages.dev/seo-aeo-geo): Plain difference between search, answer, and generative engine optimisation.
+
+## Contact
+
+- [Email Ahmudul](mailto:ahmudulhasanananda@gmail.com): Contact for local SEO, technical SEO, Google Ads, tracking, or a suitable SEO or digital marketing role.
+- [Resume](https://aharesume.netlify.app/): Separate resume site, kept on its current host for now.

@@ -1,0 +1,17 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:ahaportfolio.pages.dev:llms-txt:portfolio",
+      "displayName": "Ahmudul Hasan Ananda portfolio llms.txt",
+      "type": "text/markdown",
+      "url": "https://ahaportfolio.pages.dev/llms.txt",
+      "description": "Machine-readable Markdown index of Ahmudul Hasan Ananda portfolio pages, honest sample labels, services, and contact details. This is a readable web resource, not an MCP server, A2A agent, agent skill, or callable tool.",
+      "representativeQueries": [
+        "Who is Ahmudul Hasan Ananda and what SEO work does he show?",
+        "Show a manual local SEO and Google Business Profile check sample",
+        "Show tracking verification evidence for Google Tag Manager and server tracking",
+        "How can I contact a technical SEO specialist in Chattogram?"
+      ]
+    }
+  ]
+}
